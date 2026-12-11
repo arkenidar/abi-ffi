@@ -58,7 +58,7 @@ make -C cases/01_basic run         # run C + LuaJIT + ctypes consumers
 ## Status / roadmap
 
 * ✅ Case 01 — functions, structs, pointers (C, LuaJIT, ctypes) — *pipeline proof*
-* ⬜ Case 02 — hashtable (opaque pointer + ownership) — *flagship*
+* ✅ Case 02 — hashtable (opaque handle + ownership + iteration) (C, LuaJIT, ctypes) — *flagship*
 * ⬜ Case 03 — strings & memory ownership
 * ⬜ Case 04 — callbacks (function pointers, both directions)
 * ⬜ Case 05 — enums & error codes / out-parameters

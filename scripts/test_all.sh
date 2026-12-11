@@ -36,6 +36,7 @@ run_case() {
 }
 
 run_case "$ROOT/cases/01_basic"
+run_case "$ROOT/cases/02_hashtable"
 
 echo "-----------------------------"
 echo "passed=$PASS failed=$FAIL"

@@ -4,7 +4,7 @@
 include ../config.mk
 
 NIMFLAGS := --app:lib --nimcache:$(BUILD)/nimcache
-SRC := src/abi.nim
+SRC := src/libabi.nim
 
 .PHONY: all generated-c clean
 

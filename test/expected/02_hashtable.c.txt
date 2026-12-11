@@ -1,0 +1,9 @@
+len=3
+get(two)=2
+has(four)=0
+get(two)=22
+len=2
+has(one)=0
+each:
+three=3
+two=22

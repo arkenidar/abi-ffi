@@ -11,6 +11,8 @@
 
 #define ABI_VERSION 1
 
+#include <stdint.h>
+
 #ifdef __cplusplus
 extern "C" {
 #endif
@@ -42,6 +44,20 @@ int    abi_int_array_sum(const int* arr, int n);
 
 /* ---- memory ownership ---- */
 void   abi_free(void* p);
+
+/* ---- hash table (opaque handle) ---- */
+typedef struct abi_hash_table abi_hash_table;
+
+abi_hash_table* ht_new(void);
+void   ht_free(abi_hash_table* ht);
+void   ht_set(abi_hash_table* ht, const char* key, int64_t value);
+int64_t ht_get(abi_hash_table* ht, const char* key);
+int    ht_has(abi_hash_table* ht, const char* key);          /* 1/0 */
+void   ht_del(abi_hash_table* ht, const char* key);
+int    ht_len(abi_hash_table* ht);
+
+typedef void (*ht_visit_fn)(const char* key, int64_t value, void* userdata);
+void   ht_each(abi_hash_table* ht, ht_visit_fn fn, void* userdata);
 
 #ifdef __cplusplus
 }
