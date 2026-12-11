@@ -1,0 +1,12 @@
+version=1
+add=5
+sub=5
+mul=10.0
+is_even(4)=1
+is_even(5)=0
+point=(3,4)
+point_len=5.0
+moved=(4,6)
+heap_point=(5,6)
+dot=56
+array_sum=28
