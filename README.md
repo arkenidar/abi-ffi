@@ -34,6 +34,14 @@ Nim source ──nim c --app:lib [--compileOnly]──▶ C ──gcc/clang─�
 5. Opaque handles are `ptr` to private structs (incomplete types in C).
 6. `abi_version()` returns a monotonic int so consumers can detect ABI drift.
 
+## Documentation
+
+* [`docs/abi-research.md`](docs/abi-research.md) — why the Nim→C ABI is
+  reliable, the three Nim ABI gotchas, and C++ ABI vs C ABI.
+* [`docs/hashtable-versatility.md`](docs/hashtable-versatility.md) — how to make
+  the hash table versatile over a C ABI.
+* [`diary/`](diary/) — chronological archive of design discussions & decisions.
+
 ## Requirements
 
 * Nim (tested on 2.4.2), gcc or clang, LuaJIT, Python 3, GNU Make.

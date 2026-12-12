@@ -1,5 +1,9 @@
 # Diary
 
+> **Keep this diary up to date.** Every significant design discussion, decision,
+> or ABI finding gets a new dated entry. Deep-dive topics go in
+> [`docs/`](../docs/); this diary keeps the chronological thread.
+
 A chronological archive of the design discussions and decisions behind
 `abi-ffi`. Each entry captures the context, key points, and outcome of one
 conversation.
@@ -14,3 +18,5 @@ conversation.
 | 2026-12-12 | [06 — Types & versatility](2026-12-12-06-types-and-versatility.md) |
 | 2026-12-12 | [07 — Pending topics](2026-12-12-07-pending-topics.md) |
 | 2026-12-12 | [08 — Case 02b plan](2026-12-12-08-case-02b-plan.md) |
+| 2026-12-12 | [09 — Documentation written](2026-12-12-09-docs-written.md) |
+

@@ -19,8 +19,9 @@ into the repo. This list is the tracker.
 6. **Small practical notes** — LuaJIT `int64`→`LL`; `NimMain` auto-init;
    allocator ownership.
 
-## Plan
+## Done
 
-- [ ] Write `docs/abi-research.md` (topics 1–3, 5)
-- [ ] Write `docs/hashtable-versatility.md` (topic 4)
-- [ ] Fold topic 6 into the relevant docs/README
+- [x] Write [`docs/abi-research.md`](../docs/abi-research.md) (topics 1–3, 5)
+- [x] Write [`docs/hashtable-versatility.md`](../docs/hashtable-versatility.md) (topic 4)
+- [x] Fold topic 6 (LuaJIT `int64`→`LL`, `NimMain` auto-init, allocator
+  ownership) into `docs/abi-research.md`
