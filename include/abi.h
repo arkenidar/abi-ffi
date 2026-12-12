@@ -59,6 +59,22 @@ int    ht_len(abi_hash_table* ht);
 typedef void (*ht_visit_fn)(const char* key, int64_t value, void* userdata);
 void   ht_each(abi_hash_table* ht, ht_visit_fn fn, void* userdata);
 
+/* ---- hash table: pointer values (versatile) ---- */
+typedef struct abi_ptr_table abi_ptr_table;
+typedef void (*ht_destroy_fn)(void* value);
+
+abi_ptr_table* htp_new(void);
+void   htp_free(abi_ptr_table* pt);                             /* table only, NOT values */
+void   htp_free_full(abi_ptr_table* pt, ht_destroy_fn destroy); /* destroys remaining values */
+void   htp_set(abi_ptr_table* pt, const char* key, void* value);
+void*  htp_get(abi_ptr_table* pt, const char* key);             /* NULL if absent */
+int    htp_has(abi_ptr_table* pt, const char* key);
+void   htp_del(abi_ptr_table* pt, const char* key);             /* value ownership → caller */
+int    htp_len(abi_ptr_table* pt);
+
+typedef void (*htp_visit_fn)(const char* key, void* value, void* userdata);
+void   htp_each(abi_ptr_table* pt, htp_visit_fn fn, void* userdata);
+
 #ifdef __cplusplus
 }
 #endif

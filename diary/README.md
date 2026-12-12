@@ -19,4 +19,5 @@ conversation.
 | 2026-12-12 | [07 — Pending topics](2026-12-12-07-pending-topics.md) |
 | 2026-12-12 | [08 — Case 02b plan](2026-12-12-08-case-02b-plan.md) |
 | 2026-12-12 | [09 — Documentation written](2026-12-12-09-docs-written.md) |
+| 2026-12-12 | [10 — Case 02b implemented](2026-12-12-10-case-02b-implemented.md) |
 

@@ -20,7 +20,7 @@ GLib `GHashTable` style: the table stores raw pointers; `free_full(destroy)`
 calls your destructor on the values still present. Maximum generality at the
 cost of type safety (the consumer casts) and lifetime discipline.
 
-→ planned as **Case 02b** (`htp_*`).
+→ implemented as **Case 02b** (`htp_*`).
 
 ### 2. Tagged-union value (a "variant")
 
@@ -60,4 +60,4 @@ C has no generics, and C++ templates hit the ABI wall described in
 | `free_full(destroy)` | `destroy` is called on every remaining value |
 | `free` | table frees itself only; values left untouched |
 
-> Note: documents the planned Case 02b; update once implemented.
+> Case 02b (`htp_*`) is implemented; the ownership matrix above matches the shipped API.

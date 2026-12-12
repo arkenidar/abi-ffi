@@ -1,0 +1,8 @@
+len=3
+get(beta)=99
+has(delta)=0
+len=2
+each:
+alpha=42
+beta=99
+freed=2
