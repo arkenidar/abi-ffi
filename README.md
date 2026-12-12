@@ -63,3 +63,9 @@ make -C cases/01_basic run         # run C + LuaJIT + ctypes consumers
 * ⬜ Case 04 — callbacks (function pointers, both directions)
 * ⬜ Case 05 — enums & error codes / out-parameters
 * ⬜ C++ and Nim consumers (same ABI)
+
+## Diary
+
+A chronological archive of the design discussions and decisions lives in
+[`diary/`](diary/).
+
